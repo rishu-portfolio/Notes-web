@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background: radial-gradient(circle at top left, #6cbef9, #efbfdf);
+    min-height: 100vh;
+}
+
+/* App Container */
+.wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+/* Heading */
+h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-weight: 700;
+    text-align: left;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    width: 70px;
+    height: 5px;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    display: block;
+    margin-top: 6px;
+    border-radius: 3px;
+}
+
+/* Input Area */
+input {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input:focus {
+    border-color: #2575fc;
+}
+
+/* Save Button */
+#saveBtn {
+    margin-top: 15px;
+    padding: 14px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+#saveBtn:hover {
+    opacity: 0.95;
+}
+
+/* Warning */
+#warn {
+    color: #e74c3c;
+    margin-top: 6px;
+    display: block;
+}
+
+/* Notes Grid */
+#noteList {
+    margin-top: 30px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+/* Note Card */
+li {
+    list-style: none;
+    padding: 18px;
+    background: linear-gradient(145deg, #ffffff, #f1f4f8);
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+    position: relative;
+}
+
+/* Note Text */
+li p {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+/* Action Buttons */
+.actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.actions button {
+    padding: 8px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    background: #eef2f7;
+}
+
+.actions button:hover {
+    background: #e0e6ee;
+}
+
+.actions .remove {
+    background: #ff6b6b;
+    color: white;
+}
+
+.actions .remove:hover {
+    background: #ff5252;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .wrapper {
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    h2::after {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
